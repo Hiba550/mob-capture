@@ -1,14 +1,14 @@
-# Clear old data first
+# Clear old data
 data remove storage mobcapture:release mob_type
 
-# Get mob type from the thrown orb's item data
+# Get mob type from thrown orb
 data modify storage mobcapture:release mob_type set from entity @s Item.components."minecraft:custom_data".mob_type
 
-# Check if we have valid mob data
+# Exit if no mob data
 execute unless data storage mobcapture:release mob_type run return fail
 
-# Spawn the mob AT THE ORB'S CURRENT POSITION (not player position)
-execute at @s run function mobcapture:release/spawn with storage mobcapture:release
+# Spawn the mob
+function mobcapture:release/spawn with storage mobcapture:release
 
-# Remove the orb entity
+# Remove the orb
 kill @s
