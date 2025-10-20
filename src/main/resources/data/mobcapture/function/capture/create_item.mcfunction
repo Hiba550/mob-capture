@@ -1,0 +1,1 @@
+$give @s mobcapture:mob_release_orb[custom_name='{"text":"⚡ Captured $(mob_name)","color":"light_purple","bold":true}',lore=['{"text":"Type: $(mob_name)","color":"gray"}','{"text":"Right-click to release!","color":"yellow"}'],enchantment_glint_override=true,custom_data={captured_mob:1b,mob_type:"$(mob_type)"}] 1

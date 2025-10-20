@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "pack_format": 15,
+    "description": "§b⚡ Mob Capture §r§7- Capture & Release Mobs!\n§8Custom Items & Textures",
+    "supported_formats": {
+      "min_inclusive": 9,
+      "max_inclusive": 71
+    }
+  }
+}

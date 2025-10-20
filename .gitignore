@@ -1,0 +1,21 @@
+# Gradle
+/run/
+/datapack/
+/.gradle/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# OS
+*.log
+*.tmp
+*.DS_Store
