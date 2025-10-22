@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "mobcapture",
+  "version": "${version}",
+  "name": "Mob Capture ORB",
+  "description": "Adds two custom items: mob capture orb and mob release orb.",
+  "authors": ["quillphen"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/mobcapture/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.mobcapture.MobCaptureMod"
+    ],
+    "client": [
+      "com.example.mobcapture.client.MobCaptureModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": ["1.21.x"]
+  }
+}

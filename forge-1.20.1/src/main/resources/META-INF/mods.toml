@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+showAsResourcePack=false
+
+[[mods]]
+modId="mobcapture"
+version="${mod_version}"
+displayName="Mob Capture ORB"
+authors="quillphen"
+description='''
+Adds two custom items: mob capture orb and mob release orb.
+'''
+logoFile="icon.png"
+
+[[dependencies.mobcapture]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.mobcapture]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
